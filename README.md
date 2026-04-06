@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tailor Shop Management System
 
 A full-featured tailor shop management system with **HTML frontend** and **Python (Flask) backend**.
@@ -137,3 +138,6 @@ The `Notification` model is in place. To send SMS (order ready, delivery/payment
 - `SECRET_KEY`, `JWT_SECRET_KEY` – change in production
 - `DATABASE_URL` – DB connection string
 - `MAIL_*` – for password reset emails (optional)
+=======
+# abjad12
+>>>>>>> 21c267f7cb97497384b84c2be20af4593b973386
